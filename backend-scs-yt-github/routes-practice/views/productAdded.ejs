@@ -1,0 +1,15 @@
+<%- include('partials/head') %>
+
+  </head>
+  <body>
+    <%- include('partials/header') %>
+    <h1>Product added successfully</h1>
+    <a href="/user">Return to home</a>
+
+    <% newProducts.forEach((product)=>{ %>
+      <li>
+        <%= product.title %>
+      </li>
+   <% }); %>
+  </body>
+</html>
